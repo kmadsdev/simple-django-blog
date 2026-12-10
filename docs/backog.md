@@ -5,7 +5,10 @@
 - [x] host at port :8000
 - [x] add urls.py
 - [x] create base views
-- [ ] define views logic
+- [x] define views logic
+- [x] add hash comparison for member and admin (SHA-256 salted)
+- [x] add credentials and hash algorithms to .env
+- [x] add gateway health check to /health endpoint
 - [ ] test endpoints
 - [ ] add unit tests (pytest or similar)
 
@@ -26,9 +29,9 @@
 - [ ] add unit tests (Vitest / RTL or similar)
 
 ## database
-- [ ] sanity check the schema at docs/db-schema.md
-- [ ] create the SQL file for the initial migration schema
-- [ ] initilize database using the migration
+- [x] sanity check the schema at docs/db-schema.md
+- [x] create the SQL file for the initial migration schema
+- [x] initilize database using the migration
 - [ ] test all 3 database on django
 
 ## docs
